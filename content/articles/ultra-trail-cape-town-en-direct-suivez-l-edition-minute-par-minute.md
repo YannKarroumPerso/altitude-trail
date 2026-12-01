@@ -14,7 +14,7 @@ tags:
   - Ultra-Trail Cape Town
   - Live
   - Trail
-isLive: true
+isLive: false
 hotEventSlug: "ultra-trail-cape-town"
 externalRefs:
 ---
